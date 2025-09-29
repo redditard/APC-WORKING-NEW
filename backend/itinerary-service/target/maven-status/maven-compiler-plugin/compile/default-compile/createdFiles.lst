@@ -1,0 +1,16 @@
+com/vibecoding/tourism/itinerary/dto/ItineraryDayRequest.class
+com/vibecoding/tourism/itinerary/service/ItineraryServiceException.class
+com/vibecoding/tourism/itinerary/dto/ItinerarySummaryResponse.class
+com/vibecoding/tourism/itinerary/controller/ItineraryExceptionHandler.class
+com/vibecoding/tourism/itinerary/model/ItineraryActivity.class
+com/vibecoding/tourism/itinerary/ItineraryServiceApplication.class
+com/vibecoding/tourism/itinerary/model/ItineraryDay.class
+com/vibecoding/tourism/itinerary/dto/ItineraryDayResponse.class
+com/vibecoding/tourism/itinerary/dto/ItineraryActivityRequest.class
+com/vibecoding/tourism/itinerary/dto/ItineraryRequest.class
+com/vibecoding/tourism/itinerary/dto/ItineraryResponse.class
+com/vibecoding/tourism/itinerary/model/Itinerary.class
+com/vibecoding/tourism/itinerary/controller/ItineraryController.class
+com/vibecoding/tourism/itinerary/repository/ItineraryRepository.class
+com/vibecoding/tourism/itinerary/dto/ItineraryActivityResponse.class
+com/vibecoding/tourism/itinerary/service/ItineraryService.class

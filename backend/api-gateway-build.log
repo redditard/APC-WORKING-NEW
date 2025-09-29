@@ -1,0 +1,82 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.vibecoding.tourism:api-gateway >-----------------
+[INFO] Building api-gateway 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ api-gateway ---
+[INFO] Deleting /home/mayank/Documents/APC PROJECT WORKINGG!!/backend/api-gateway/target
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ api-gateway ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ api-gateway ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 2 source files with javac [debug parameters release 21] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ api-gateway ---
+[INFO] skip non existing resourceDirectory /home/mayank/Documents/APC PROJECT WORKINGG!!/backend/api-gateway/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ api-gateway ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 21] to target/test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ api-gateway ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.vibecoding.tourism.gateway.ApiGatewayApplicationTests
+23:24:35.230 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.vibecoding.tourism.gateway.ApiGatewayApplicationTests]: ApiGatewayApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+23:24:35.290 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.vibecoding.tourism.gateway.ApiGatewayApplication for test class com.vibecoding.tourism.gateway.ApiGatewayApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.2)
+
+2025-09-28T23:24:35.577+05:30  INFO 820151 --- [api-gateway] [           main] c.v.t.g.ApiGatewayApplicationTests       : Starting ApiGatewayApplicationTests using Java 25.0.1 with PID 820151 (started by mayank in /home/mayank/Documents/APC PROJECT WORKINGG!!/backend/api-gateway)
+2025-09-28T23:24:35.578+05:30  INFO 820151 --- [api-gateway] [           main] c.v.t.g.ApiGatewayApplicationTests       : No active profile set, falling back to 1 default profile: "default"
+2025-09-28T23:24:36.226+05:30  INFO 820151 --- [api-gateway] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f813757a-560a-3f97-be1e-5b78fdc06363
+2025-09-28T23:24:36.836+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2025-09-28T23:24:36.837+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2025-09-28T23:24:36.837+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2025-09-28T23:24:36.837+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2025-09-28T23:24:36.837+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2025-09-28T23:24:36.837+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2025-09-28T23:24:36.837+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2025-09-28T23:24:36.837+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2025-09-28T23:24:36.837+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2025-09-28T23:24:36.837+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2025-09-28T23:24:36.838+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2025-09-28T23:24:36.838+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2025-09-28T23:24:36.838+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2025-09-28T23:24:36.838+05:30  INFO 820151 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2025-09-28T23:24:37.038+05:30  INFO 820151 --- [api-gateway] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 3 endpoints beneath base path '/actuator'
+2025-09-28T23:24:37.282+05:30  INFO 820151 --- [api-gateway] [           main] c.v.t.g.ApiGatewayApplicationTests       : Started ApiGatewayApplicationTests in 1.922 seconds (process running for 2.434)
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.566 s -- in com.vibecoding.tourism.gateway.ApiGatewayApplicationTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 3, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ api-gateway ---
+[INFO] Building jar: /home/mayank/Documents/APC PROJECT WORKINGG!!/backend/api-gateway/target/api-gateway-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:3.3.2:repackage (repackage) @ api-gateway ---
+[INFO] Replacing main artifact /home/mayank/Documents/APC PROJECT WORKINGG!!/backend/api-gateway/target/api-gateway-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to /home/mayank/Documents/APC PROJECT WORKINGG!!/backend/api-gateway/target/api-gateway-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.220 s
+[INFO] Finished at: 2025-09-28T23:24:38+05:30
+[INFO] ------------------------------------------------------------------------

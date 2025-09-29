@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: itinerary-service
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/tourism_db}
+      auto-index-creation: true
+server:
+  port: ${SERVER_PORT:8082}

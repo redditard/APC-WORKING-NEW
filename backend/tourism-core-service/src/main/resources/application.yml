@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: tourism-core-service
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/tourism_db}
+      auto-index-creation: true
+server:
+  port: ${SERVER_PORT:8081}
+
+services:
+  itinerary:
+    base-url: ${ITINERARY_SERVICE_URL:http://localhost:8082}
+
+app:
+  security:
+    jwt:
+      secret: ${JWT_SECRET:ZGVmYXVsdC1zZWNyZXQtdG9rZW4tZm9yLXRvdXJpc20tcGxhdGZvcm0=}
+      expiration-millis: ${JWT_EXPIRATION_MILLIS:3600000}
+      issuer: ${JWT_ISSUER:vibecoding-tourism}

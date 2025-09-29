@@ -1,0 +1,6 @@
+com/vibecoding/tourism/core/service/PackageServiceTest.class
+com/vibecoding/tourism/core/service/ItineraryGatewayServiceTest.class
+com/vibecoding/tourism/core/service/TourServiceTest.class
+com/vibecoding/tourism/core/service/BookingServiceTest.class
+com/vibecoding/tourism/core/service/AuthServiceTest.class
+com/vibecoding/tourism/core/TourismCoreServiceApplicationTests.class
